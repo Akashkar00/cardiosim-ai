@@ -1,0 +1,22 @@
+[theme]
+# Design tokens mirror src/cardiosim/ui/theme.py (the gradient top bar is applied by CSS).
+base = "light"
+primaryColor = "#E11D48"
+backgroundColor = "#F7F6FA"
+secondaryBackgroundColor = "#FFF1F2"
+textColor = "#0F172A"
+linkColor = "#BE123C"
+borderColor = "#E8E6EE"
+baseRadius = "12px"
+buttonRadius = "12px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

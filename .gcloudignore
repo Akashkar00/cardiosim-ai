@@ -1,0 +1,10 @@
+# Allowlist for `gcloud run deploy --source .`
+*
+!Dockerfile
+!requirements.txt
+!app.py
+!src/
+!src/**
+!.streamlit/
+!.streamlit/**
+**/__pycache__/

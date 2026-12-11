@@ -1,0 +1,8 @@
+# Only the app, its source and its config go into the image
+*
+!requirements.txt
+!app.py
+!src/
+!.streamlit/
+**/__pycache__
+**/*.pyc
